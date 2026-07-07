@@ -34,7 +34,7 @@ Built with Python in Google Colab.
 
 ## Results
 - Model: Naive Bayes Classifier
-- Accuracy: ~97%
+- Accuracy: ~94%
 
 ## Author
 Abinaya Anbazhagan
